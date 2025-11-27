@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Best Digital Marketing Services in USA - SEO, Web Development, Video Editing, Graphic Designing, Google Ads, Meta Ads, Local SEO and more.">
+    <meta name="keywords" content="Digital Marketing, SEO, Web Development, Video Editing, Graphic Designing, Google Ads, Meta Ads, Local SEO, Social Media Marketing, PPC, Competitor Analysis">
+    <meta name="author" content="United Ranker">
+    <title>Best Digital Marketing Services in USA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1>Best Digital Marketing Services in USA</h1>
+            <p>Grow your business with professional digital marketing services that deliver measurable results.</p>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2>Our Digital Marketing Services</h2>
+            <p>We offer a comprehensive range of services to help your business thrive online:</p>
+            <ul>
+                <li><a href="https://unitedranker.com/search-engine-optimization/" target="_blank">Search Engine Optimization (SEO)</a></li>
+                <li><a href="https://unitedranker.com/" target="_blank">Web Development</a></li>
+                <li><a href="https://unitedranker.com/" target="_blank">Video Editing</a></li>
+                <li><a href="https://unitedranker.com/graphic-design/" target="_blank">Graphic Designing</a></li>
+                <li><a href="https://unitedranker.com/pay-per-click-management/" target="_blank">Google Ads / PPC Management</a></li>
+                <li><a href="https://unitedranker.com/" target="_blank">Meta Ads / Facebook Ads</a></li>
+                <li><a href="https://unitedranker.com/social-media-marketing/" target="_blank">Social Media Marketing</a></li>
+                <li><a href="https://unitedranker.com/competitor-analysis/" target="_blank">Competitor Analysis</a></li>
+                <li><a href="https://unitedranker.com/" target="_blank">Local SEO</a></li>
+                <li>Email Marketing</li>
+                <li>Content Marketing</li>
+                <li>Online Reputation Management</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>Why Choose Us?</h2>
+            <h3>Expertise & Experience</h3>
+            <p>Our team of professionals has years of experience in delivering successful digital marketing campaigns for businesses across the USA.</p>
+
+            <h3>Data-Driven Strategies</h3>
+            <p>We rely on analytics and data-driven insights to ensure maximum ROI for your marketing investments.</p>
+
+            <h3>Customized Solutions</h3>
+            <p>Every business is unique. We tailor our services to meet your specific needs and objectives.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Reach out to our team today to discuss your digital marketing needs.</p>
+            <ul>
+                <li>Phone: <a href="tel:+13076551640">(307) 655-1640</a></li>
+                <li>Email: <a href="mailto:info@unitedranker.com">info@unitedranker.com</a></li>
+                <li>Head Office: 110 E Wilshire Ave ste 100, Fullerton, CA 92832</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 United Ranker. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
